@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.talalalshamsi.uaecalendar",
+        "sha256_cert_fingerprints": ["BC:9E:35:5C:E7:6C:85:6E:5F:5B:C8:C1:9F:DA:7A:29:C8:47:5F:0F:ED:64:CA:77:BC:68:21:15:BE:D8:63:EB"]
+      }
+    }]
